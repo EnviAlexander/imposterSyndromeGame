@@ -1,0 +1,96 @@
+{
+    "question_1": {
+        "question": "HTTP is stateless, yet a PHP site can remember you are logged in from one page to the next. How do sessions manage that?",
+        "answers": [
+        "All the session data is written into the page's HTML and resubmitted on every request.",
+        "PHP keeps the connection to the browser open for the length of the visit.",
+        "The server stores the data against a session ID and sends that ID to the browser as a cookie, which comes back with each subsequent request.",
+        "The server identifies returning visitors by their IP address."
+        ],
+        "correct_answer": "The server stores the data against a session ID and sends that ID to the browser as a cookie, which comes back with each subsequent request."
+    },
+    "question_2": {
+        "question": "You must #include <iostream> before you can use std::cout or std::cin.",
+        "answers":[
+            "True",
+            "False"
+        ],
+        "correct_answer": "True"
+    },
+    "question_3":{
+        "question": "After successfully compiling Calculator.java with javac, which command actually runs the program?",
+        "answers": [
+            "java Calculator.java",
+            "java Calculator",
+            "javac Calculator",
+            "run Calculator.class"
+        ],
+        "correct_answer": "java Calculator"
+    },
+    "question_4": {
+        "question": "The sizeof operator evaluates to a value of what type?",
+        "answers": [
+            "size_t (an unsigned integer type)",
+            "a pointer",
+            "int",
+            "long double"
+        ],
+        "correct_answer": "size_t (an unsigned integer type)"
+    },
+    "question_5": {
+        "question": "Every class in a Java program must contain a public static void main(String[] args) method.",
+        "answers": [
+            "True", 
+            "False"
+        ],
+        "correct_answer": "False"
+    },
+    "question_6": {
+        "question": "What does the following code print?\n\nint month = 6;\nString season = switch (month) {\n  case 12, 1, 2 -> 'winter';\n  case 3, 4, 5 -> 'spring';\n  case 6, 7, 8 -> 'summer';\n  default -> 'fall';\n};\nSystem.out.println(season);",
+        "answers": [
+            "winter", 
+            "spring", 
+            "summer", 
+            "6"
+        ],
+        "correct_answer": "summer"
+    },
+    "question_7": {
+        "question": "The size of a C array is fixed when it is declared and cannot change while the program runs.",
+        "answers": [
+            "True", 
+            "False"
+        ],
+        "correct_answer": "True"
+    },
+    "question_8": {
+        "question": "Which header provides std::mt19937 and std::uniform_int_distribution?",
+        "answers": [
+            "<chrono>", 
+            "<cstdlib>", 
+            "<random>", 
+            "<iostream>"
+        ],
+        "correct_answer": "<random>"
+    },
+    "question_9": {
+        "question": "What does the following code print, and how many lines does it occupy?. System.out.print('X');\nSystem.out.print('Y');\nSystem.out.println('Z');",
+        "answers": [
+            "One line: X Y Z (with spaces)",
+            "One line: XYZ",
+            "Two lines: XY then Z",
+            "Three lines: X, Y, Z"
+        ],
+        "correct_answer": "One line: XYZ"
+    },
+    "question_10": {
+        "question": "What does sizeof(char) always evaluate to?",
+        "answers": [
+            "1",
+            "8",
+            "the same as sizeof(int)",
+            "it depends on the platform"
+        ],
+        "correct_answer": "1"
+        }
+}
